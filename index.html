@@ -1,44 +1,130 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
-    <title>Meu Primeiro Site</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Escola Nide | Página Inicial</title>
+
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            background-color: #eaf2f8;
-            text-align: center;
-            padding: 50px;
+            background-color: #f4f7f4;
+            color: #26352b;
         }
 
-        h1 {
-            color: #1769aa;
-        }
-
-        p {
-            font-size: 20px;
-            color: #333333;
-        }
-
-        button {
-            background-color: #1769aa;
+        header {
+            background-color: #176b45;
             color: white;
-            padding: 12px 24px;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
+            padding: 35px 20px;
+            text-align: center;
         }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 15px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 70px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: #176b45;
+        }
+
+        main p {
+            font-size: 17px;
+            line-height: 1.7;
+            margin-bottom: 35px;
+        }
+
+        .botoes {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .botao {
+            display: inline-block;
+            background-color: #176b45;
+            color: white;
+            text-decoration: none;
+            padding: 15px 35px;
+            border-radius: 6px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            background-color: #104d32;
+        }
+
+        footer {
+            background-color: #e2ebe4;
+            text-align: center;
+            padding: 20px;
+            margin-top: 80px;
+            font-size: 14px;
+        }
+
     </style>
 </head>
+
 <body>
 
-    <h1>Olá! Seja bem-vindo!</h1>
+    <header>
+        <h1>Escola Estadual Profa. Nide Zaim Cardoso</h1>
+        <p>Mairiporã – São Paulo</p>
+    </header>
 
-    <p>Este é o meu primeiro site criado no GitHub.</p>
+    <main>
 
-    <button onclick="alert('Você conseguiu!')">
-        Clique aqui
-    </button>
+        <h2>Bem-vindos à Escola Nide!</h2>
+
+        <p>
+            Este é o espaço institucional da nossa escola.
+            Aqui, estudantes, familiares e comunidade escolar
+            poderão acompanhar informações, comunicados,
+            atividades e acontecimentos da vida escolar.
+        </p>
+
+        <div class="botoes">
+
+            <a href="calendario.html" class="botao">
+                Calendário
+            </a>
+
+            <a href="contato.html" class="botao">
+                Contato
+            </a>
+
+        </div>
+
+    </main>
+
+    <footer>
+        Escola Estadual Profa. Nide Zaim Cardoso
+        <br>
+        Mairiporã – SP
+    </footer>
 
 </body>
 </html>
